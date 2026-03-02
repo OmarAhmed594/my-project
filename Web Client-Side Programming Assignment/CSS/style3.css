@@ -1,0 +1,40 @@
+        body {
+            margin: 0;
+            font-family: 'Arial';
+            background-image: url(../Image/d0489918-7397-470e-826a-956a310a7ee8.png);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 600px;
+            text-align: center;
+        }
+
+        
+
+        .card h1 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .card h1 span {
+            font-size: 28px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .emoji {
+            font-size: 28px;
+            margin-left: 10px;
+        }
